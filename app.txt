@@ -1,2 +1,3 @@
-Ligne modifiée par B.
-Ajout de la fonctionnalite 1. 
+Ligne modifiée par A et B.
+
+Ajout de la fonctionnalite 1.
